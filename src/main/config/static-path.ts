@@ -7,7 +7,7 @@ const env = app.isPackaged ? 'production' : 'development'
 
 const filePath = {
   winURL: {
-    development: `http://localhost:${process.env.PORT}`,
+    development: `http://localhost:${process.env.RENDERER_PORT}`,
     production: `file://${join(
       app.getAppPath(),
       'dist',
@@ -17,7 +17,7 @@ const filePath = {
     )}`,
   },
   loadingURL: {
-    development: `http://localhost:${process.env.PORT}/public/loader.html`,
+    development: `http://localhost:${process.env.RENDERER_PORT}/public/loader.html`,
     production: `file://${join(
       app.getAppPath(),
       'dist',

@@ -6,7 +6,7 @@
   >
     <n-global-style />
     <n-message-provider>
-      <title-bar />
+      <title-bar v-if="systemInfo" />
       <router-view v-slot="{ Component }">
         <component :is="Component" />
       </router-view>
@@ -31,6 +31,7 @@ import typescript from 'highlight.js/lib/languages/typescript'
 
 hljs.registerLanguage('typescript', typescript)
 
+const { systemInfo, ipcRendererChannel } = window
 const themeStore = useThemeStore()
 
 const theme = computed(() => (themeStore.isDark ? darkTheme : null))
@@ -52,7 +53,7 @@ const themeOverrides = computed<GlobalThemeOverrides>(() => {
 })
 
 onMounted(() => {
-  invoke('win-ready')
+  if (ipcRendererChannel) invoke('win-ready')
   themeStore.updateTheme()
 })
 </script>
