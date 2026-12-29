@@ -1,3 +1,1 @@
-import * as config from '@ikaros-cli/prettier-config'
-
-export default config
+export { default } from '@ikaros-cli/prettier-config'

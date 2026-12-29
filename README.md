@@ -3,7 +3,7 @@
 ![GitHub Repo stars](https://img.shields.io/github/stars/umbrella22/electron-vue-template)
 [![vue](https://img.shields.io/badge/vue-3.5-brightgreen.svg)](https://github.com/vuejs/vue-next)
 [![rspack](https://img.shields.io/badge/rspack-2-brightgreen.svg)](https://rspack.dev/index)
-[![electron](https://img.shields.io/badge/electron-42-brightgreen.svg)](https://github.com/electron/electron)
+[![electron](https://img.shields.io/badge/electron-45.8.2-brightgreen.svg)](https://github.com/electron/electron)
 [![license](https://img.shields.io/github/license/mashape/apistatus.svg)](https://github.com/umbrella22/electron-vue-template/blob/master/LICENSE)
 
 # Installation

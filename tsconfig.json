@@ -2,7 +2,6 @@
   "compileOnSave": false,
   "compilerOptions": {
     "resolveJsonModule": true,
-    "baseUrl": "./",
     "outDir": "./dist/electron",
     "sourceMap": true,
     "declaration": false,
@@ -14,10 +13,10 @@
     "importHelpers": true,
     "target": "ESNext",
     "paths": {
-      "@config/*": ["config/*"],
-      "@ipcManager/*": ["src/ipc-manager/*"],
-      "@renderer/*": ["src/renderer/*"],
-      "@main/*": ["src/main/*"]
+      "@config/*": ["./config/*"],
+      "@ipcManager/*": ["./src/ipc-manager/*"],
+      "@renderer/*": ["./src/renderer/*"],
+      "@main/*": ["./src/main/*"]
     },
     "typeRoots": ["node_modules/@types"],
     "lib": ["es2018", "dom"],

@@ -25,40 +25,44 @@
     "npm": ">=10.9.0"
   },
   "dependencies": {
-    "electron-updater": "^6.8.9"
+    "electron-updater": "^6.8.11"
   },
   "devDependencies": {
-    "@iconify-json/tdesign": "^1.2.11",
+    "@iconify-json/tdesign": "^1.2.20",
     "@ikaros-cli/ikaros": "^4.0.0",
     "@ikaros-cli/ikaros-platform-desktop-client": "^4.0.0",
     "@ikaros-cli/plugin-vue": "^4.0.0",
-    "@ikaros-cli/prettier-config": "^0.8.0",
-    "@ikaros-cli/stylelint-config": "^0.8.0",
-    "@rspack/core": "^2.3.6",
-    "@types/adm-zip": "^0.5.8",
+    "@ikaros-cli/prettier-config": "^3.5.0",
+    "@ikaros-cli/stylelint-config": "^3.5.0",
+    "@rspack/core": "^2.3.7",
     "@types/fs-extra": "^11.0.4",
-    "@types/node": "^25.9.2",
-    "@types/semver": "^7.7.1",
-    "@unocss/preset-wind4": "^66.7.0",
-    "adm-zip": "^0.6.0",
-    "axios": "^1.18.0",
-    "detect-port": "^2.1.0",
-    "electron": "^42.2.0",
-    "electron-builder": "^26.15.2",
+    "@types/node": "^26.6.12",
+    "@types/semver": "^7.8.0",
+    "@unocss/preset-wind4": "^66.15.0",
+    "adm-zip": "^0.7.2",
+    "axios": "^1.23.0",
+    "detect-port": "^2.1.1",
+    "electron": "45.8.2",
+    "electron-builder": "^26.18.0",
     "electron-devtools-installer": "^4.0.0",
-    "electron-log": "^5.4.4",
-    "electron-store": "^11.0.2",
-    "fs-extra": "^11.3.5",
-    "highlight.js": "^11.11.1",
-    "naive-ui": "^2.44.1",
-    "pinia": "3.0.4",
-    "rspack-unocss-plugin": "^0.1.0",
-    "sass-embedded": "^1.100.0",
-    "semver": "^7.8.2",
-    "tsx": "^4.22.4",
-    "typescript": "^6.0.3",
-    "unocss": "^66.7.0",
-    "vue": "^3.5.35",
-    "vue-router": "^5.1.0"
+    "electron-log": "^5.5.0",
+    "electron-store": "^12.0.0",
+    "fs-extra": "^11.4.1",
+    "highlight.js": "^11.13.0",
+    "naive-ui": "^2.45.3",
+    "pinia": "4.1.1",
+    "rspack-unocss-plugin": "^0.5.0",
+    "sass-embedded": "^1.109.0",
+    "semver": "^7.8.6",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "unocss": "^66.15.0",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
+  },
+  "overrides": {
+    "stylelint-config-recommended-vue": {
+      "stylelint-config-recommended": "^18.0.0"
+    }
   }
 }
